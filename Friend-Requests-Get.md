@@ -34,32 +34,29 @@ None.
 
 | Parameter | Type | Description |
 |:----------|:-----|:------------|
-| `friendRequests` | `friendRequest[]` | An array containing all friend requests. |
-| `friendRequest.id` | number | The ID of the invitation. |
-| `friendRequest.sender` | object | The user who sent the request. |
-| `friendRequest.sender.id` | number | - |
-| `friendRequest.sender.username` | string | - |
-| `friendRequest.receiver` | object | The user who received the request. |
-| `friendRequest.receiver.id` | number | - |
-| `friendRequest.receiver.username` | string | - |
+| `id` | number | The ID of the invitation. |
+| `sender` | object | The user who sent the request. |
+| `sender.id` | number | - |
+| `sender.username` | string | - |
+| `receiver` | object | The user who received the request. |
+| `receiver.id` | number | - |
+| `receiver.username` | string | - |
 
 ### Example response
 
 ```js
-{
-    "friendRequests": [
-        {
+[
+    {
+        "id": "number",
+        "sender": {
             "id": "number",
-            "sender": {
-                "id": "number",
-                "username": "string"
-            },
-            "receiver": {
-                "id": "number",
-                "username": "string"
-            }
+            "username": "string"
         },
-        ...
-    ]
-}
+        "receiver": {
+            "id": "number",
+            "username": "string"
+        }
+    },
+    ...
+]
 ```
