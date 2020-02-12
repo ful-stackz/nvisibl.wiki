@@ -1,6 +1,6 @@
 ## Description
 
-This endpoint provides a list of friend requests sent by a specified user.
+This endpoint provides a list of friend requests that a specified user is part of.
 
 ## Method
 
@@ -14,7 +14,7 @@ This endpoint provides a list of friend requests sent by a specified user.
 
 | Parameter | Type | Description |
 |:----------|:-----|:------------|
-| `id` | number | The ID of the user who owns the requests. |
+| `id` | number | The ID of the user. |
 
 ## Query parameters
 
@@ -28,7 +28,7 @@ None.
 
 | Header | Required | Value | Description |
 |:-------|:---------|:------|:------------|
-| `Authorization` | required | `Bearer [token]` | The `token` must be issued to the user who owns the friend requests.
+| `Authorization` | required | `Bearer [token]` | The `token` must be issued to the user whose id is specified.
 
 ## Response
 
@@ -36,9 +36,12 @@ None.
 |:----------|:-----|:------------|
 | `friendRequests` | `friendRequest[]` | An array containing all friend requests. |
 | `friendRequest.id` | number | The ID of the invitation. |
-| `friendRequest.user` | object | The user to whom the invitation was sent. |
-| `friendRequest.user.id` | number | The ID of the user to whom the invitation was sent. |
-| `friendRequest.user.username` | string | The username of the user to whom the invitation was sent. |
+| `friendRequest.sender` | object | The user who sent the request. |
+| `friendRequest.sender.id` | number | - |
+| `friendRequest.sender.username` | string | - |
+| `friendRequest.receiver` | object | The user who received the request. |
+| `friendRequest.receiver.id` | number | - |
+| `friendRequest.receiver.username` | string | - |
 
 ### Example response
 
@@ -47,7 +50,11 @@ None.
     "friendRequests": [
         {
             "id": "number",
-            "user": {
+            "sender": {
+                "id": "number",
+                "username": "string"
+            },
+            "receiver": {
                 "id": "number",
                 "username": "string"
             }
