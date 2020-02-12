@@ -2,13 +2,13 @@
 
 This endpoint provides functionality for requesting a long-term access token.
 
-## URL
-
-`/api/auth/renew-token`
-
 ## Method
 
 **POST**
+
+## URL
+
+`/api/auth/renew-token`
 
 ## Query parameters
 
