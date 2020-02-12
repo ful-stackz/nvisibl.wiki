@@ -25,5 +25,20 @@ None.
 
 | Parameter | Type | Description |
 |:----------|:-----|:------------|
-| `accessToken` | string | A short-lived access token to be used for requesting a long-term one. |
+| `auth.accessToken` | string | Access token. |
+| `auth.createdAt` | string | A UTC date-time string, indicating when the token was created. For example, `"2020-02-12T10:00:00.0000000+01:00"`. |
+| `auth.validBefore` | string | A UTC date-time string, indicating until when the token is valid. For example, `"2020-02-12T10:00:00.0000000+01:00"`. |
 | `userId` | number | The ID of the user corresponding to the provided `username` and `password`. |
+
+### Example response
+
+```json
+{
+    "auth": {
+        "accessToken": "string",
+        "createdAt": "UTC date-time string",
+        "validBefore": "UTC date-time string"
+    },
+    "userId": "number"
+}
+```
