@@ -6,6 +6,10 @@ This endpoint provides functionality for registering a user into the nvisibl dat
 
 `/api/auth/register`
 
+## Method
+
+**POST**
+
 ## Query parameters
 
 None.
