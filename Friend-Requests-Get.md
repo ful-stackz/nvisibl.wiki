@@ -35,14 +35,23 @@ None.
 | Parameter | Type | Description |
 |:----------|:-----|:------------|
 | `friendRequests` | `friendRequest[]` | An array containing all friend requests. |
-| `friendRequest.userId` | number | The ID of the user to whom the invitation is sent. |
+| `friendRequest.id` | number | The ID of the invitation. |
+| `friendRequest.user` | object | The user to whom the invitation was sent. |
+| `friendRequest.user.id` | number | The ID of the user to whom the invitation was sent. |
+| `friendRequest.user.username` | string | The username of the user to whom the invitation was sent. |
 
 ### Example response
 
 ```js
 {
     "friendRequests": [
-        { "userId": "number" },
+        {
+            "id": "number",
+            "user": {
+                "id": "number",
+                "username": "string"
+            }
+        },
         ...
     ]
 }
