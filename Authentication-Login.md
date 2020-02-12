@@ -6,6 +6,10 @@ This endpoint provides the functionality for obtaining an initial access token. 
 
 `/api/auth/login`
 
+## Method
+
+**POST**
+
 ## Query parameters
 
 None.
