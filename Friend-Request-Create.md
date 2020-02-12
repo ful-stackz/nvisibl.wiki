@@ -34,4 +34,20 @@ None.
 
 ## Response
 
-`HTTP/200`
+| Parameter | Type | Description |
+|:----------|:-----|:------------|
+| `id` | number | The ID of the newly created friend request. |
+| `user.id` | number | The ID of the user to whom the friend request was sent. |
+| `user.username` | string | The username of the user to whom the friend request was sent. |
+
+### Example response
+
+```js
+{
+    "id": "number",
+    "user": {
+        "id": "number",
+        "username": "string"
+    }
+}
+```
