@@ -1,6 +1,6 @@
 ## Description
 
-This endpoint provides the functionality for obtaining an initial access token. This token is short-lived and should be renewed as soon as possible using the [/renew-token](/#) endpoint.
+This endpoint provides the functionality for obtaining an initial access token. The provided token is valid for 5 minutes. The token should be used for requesting a long-term one using the [/renew-token](/#) endpoint.
 
 ## URL
 
