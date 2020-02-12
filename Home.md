@@ -12,12 +12,17 @@ Base `/api/auth`
 
 Base `/api/users`
 
-- GET /
-- GET /{id}
-- GET /{id}/friends
-- GET /{id}/chatrooms
-- POST /
-- POST /{id}/friends
+### Main
+
+- GET - get a list of users
+- GET /{id} - get a specific user
+- GET /{id}/friends - get a list of user's friends
+- GET /{id}/chatrooms - get a list of chat rooms in which a user participates
+- [GET /{id}/friend-requests](https://github.com/ful-stackz/nvisibl/wiki/Friend-Requests-Get) - get a list of a user's friend requests
+- POST - create a new user
+- POST /{id}/friends - add new friend to a user
+- [POST /{id}/friend-requests](https://github.com/ful-stackz/nvisibl/wiki/Friend-Request-Create) - send a friend request
+- [POST /{id}/friend-requests/{friend-request-id}](https://github.com/ful-stackz/nvisibl/wiki/Friend-Request-Answer) - answer a friend request (accept/reject)
 
 ## Chatrooms
 
