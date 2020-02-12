@@ -6,6 +6,10 @@ This endpoint provides functionality for requesting a long-term access token.
 
 `/api/auth/renew-token`
 
+## Method
+
+**POST**
+
 ## Query parameters
 
 None.
